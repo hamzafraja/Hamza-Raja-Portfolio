@@ -14,18 +14,15 @@ interface MediaItem {
 }
 
 const videoAds: MediaItem[] = [
-  // Newest
-  { src: "/portfolio/video-ads/untammed-ai-ad.mp4",    label: "Untammed",          type: "Video Ad" },
-  { src: "/portfolio/video-ads/untammed-ai-song.mp4",  label: "Untammed",          type: "Video Ad" },
-  { src: "/portfolio/video-ads/care-verdict.mp4",      label: "Care Verdict",      type: "Video Ad" },
-  { src: "/portfolio/video-ads/aimerla.mp4",           label: "Aimerla",           type: "Video Ad" },
-  // Sugar Baby Care
-  { src: "/portfolio/video-ads/sugar-baby-2.mp4",      label: "Sugar Baby Care",   type: "Video Ad" },
-  // Luhxe
   { src: "/portfolio/video-ads/luhxe-2.mp4",           label: "Luhxe",             type: "Video Ad" },
   { src: "/portfolio/video-ads/luhxe-founder.mp4",     label: "Luhxe",             type: "Video Ad" },
-  // Others
+  { src: "/portfolio/video-ads/sugar-baby-2.mp4",      label: "Sugar Baby Care",   type: "Video Ad" },
+  { src: "/portfolio/video-ads/care-verdict.mp4",      label: "Care Verdict",      type: "Video Ad" },
+  { src: "/portfolio/video-ads/aimerla.mp4",           label: "Aimerla",           type: "Video Ad" },
   { src: "/portfolio/video-ads/dip-1.mp4",             label: "We Are Dip",        type: "Video Ad" },
+  { src: "/portfolio/video-ads/untammed-ai-ad.mp4",    label: "Untammed",          type: "Video Ad" },
+  { src: "/portfolio/video-ads/untammed-ai-song.mp4",  label: "Untammed",          type: "Video Ad" },
+  // The rest
   { src: "/portfolio/video-ads/japanese-pod.mp4",      label: "JapanesePod101",    type: "Video Ad" },
   { src: "/portfolio/video-ads/lumos-3.mp4",           label: "Lumos",             type: "Video Ad" },
 ];
