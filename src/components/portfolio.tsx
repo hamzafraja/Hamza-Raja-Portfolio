@@ -199,9 +199,10 @@ function VideoCard({
       <video
         ref={videoRef}
         src={item.src}
+        poster={item.src.replace("/video-ads/", "/video-posters/").replace(/\.mp4$/, ".webp")}
         muted
         playsInline
-        preload="metadata"
+        preload="none"
         loop
         className="w-full h-full object-cover"
       />
