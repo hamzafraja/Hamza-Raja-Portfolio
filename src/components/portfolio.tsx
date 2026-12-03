@@ -14,23 +14,25 @@ interface MediaItem {
 }
 
 const videoAds: MediaItem[] = [
+  // Newest
+  { src: "/portfolio/video-ads/untammed-ai-ad.mp4",    label: "Untammed",          type: "Video Ad" },
+  { src: "/portfolio/video-ads/untammed-ai-song.mp4",  label: "Untammed",          type: "Video Ad" },
+  { src: "/portfolio/video-ads/care-verdict.mp4",      label: "Care Verdict",      type: "Video Ad" },
+  { src: "/portfolio/video-ads/aimerla.mp4",           label: "Aimerla",           type: "Video Ad" },
   // Sugar Baby Care
   { src: "/portfolio/video-ads/sugar-baby-2.mp4",      label: "Sugar Baby Care",   type: "Video Ad" },
-  { src: "/portfolio/video-ads/sugar-baby-3.mp4",      label: "Sugar Baby Care",   type: "Video Ad" },
   // Luhxe
   { src: "/portfolio/video-ads/luhxe-2.mp4",           label: "Luhxe",             type: "Video Ad" },
   { src: "/portfolio/video-ads/luhxe-founder.mp4",     label: "Luhxe",             type: "Video Ad" },
-  // We Are Dip
-  { src: "/portfolio/video-ads/dip-1.mp4",             label: "We Are Dip",        type: "Video Ad" },
-  { src: "/portfolio/video-ads/dip-2.mp4",             label: "We Are Dip",        type: "Video Ad" },
   // Others
+  { src: "/portfolio/video-ads/dip-1.mp4",             label: "We Are Dip",        type: "Video Ad" },
   { src: "/portfolio/video-ads/japanese-pod.mp4",      label: "JapanesePod101",    type: "Video Ad" },
   { src: "/portfolio/video-ads/lumos-3.mp4",           label: "Lumos",             type: "Video Ad" },
-  { src: "/portfolio/video-ads/lumos-knitting.mp4",    label: "Lumos",             type: "Video Ad" },
-  { src: "/portfolio/video-ads/metallic-flooring.mp4", label: "Metallic Flooring", type: "Video Ad" },
 ];
 
 const staticAds: MediaItem[] = [
+  // Untammed
+  { src: "/portfolio/static-ads/untammed-ingredients.webp",              label: "Untammed",       type: "Static Ad" },
   // Flair
   { src: "/portfolio/static-ads/flair-futbol-1.webp",                    label: "Flair Futbol",   type: "Static Ad" },
   { src: "/portfolio/static-ads/flair-futbol-2.webp",                    label: "Flair Futbol",   type: "Static Ad" },
@@ -39,7 +41,6 @@ const staticAds: MediaItem[] = [
   { src: "/portfolio/static-ads/sugar-baby.webp",                        label: "Sugar Baby Care", type: "Static Ad" },
   { src: "/portfolio/static-ads/Sugar Baby Care - Before:after.webp",    label: "Sugar Baby Care", type: "Static Ad" },
   // Enclir
-  { src: "/portfolio/static-ads/Enclir static ad.jpg",                   label: "Enclir",         type: "Static Ad" },
   { src: "/portfolio/static-ads/Enclir (before:after) - Static Ad.webp", label: "Enclir",         type: "Static Ad" },
   // We Are Dip
   { src: "/portfolio/static-ads/dip-static.webp",                        label: "We Are Dip",     type: "Static Ad" },
